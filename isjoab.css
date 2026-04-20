@@ -1,0 +1,36 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+fieldset{
+    width: 60%;
+    margin: auto;
+    padding-top: 40px;
+}
+
+#sectiontitleyey {
+    display: inline;
+    background-color: #deeaf5;
+    border: 1px black;
+    padding: 5px 0;
+    border-style: solid;
+    margin: auto;
+    width: 67%;
+    text-align: center;
+}
+
+.boldbold {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.boldboldminusthebold {
+    font-size: 20px;
+}
+    
+
+.inline-input{
+    display: inline;
+}
+
+
